@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="UTF-8" />
+<title>Planer zadań</title>
+<style>
+  body {
+    font-family: Verdana, Arial, sans-serif;
+    width: 320px;
+    margin: 20px auto;
+  }
+  header, footer {
+    text-align: center;
+    font-weight: bold;
+    padding: 10px;
+    color: rgb(172, 15, 15);
+    text-shadow: 4px 4px rgb(185, 12, 12);
+  }
+  header {
+    background-color: rgb(75, 19, 187);
+  }
+  footer {
+    background-color: rgb(88, 5, 255);
+  }
+  nav {
+    background-color: rgb(230, 111, 15);
+    color: white;
+    text-align: center;
+    height: 50px;
+    padding-top: 10px;
+    text-shadow: 4px 4px rgb(139, 0, 204);
+  }
+  aside {
+    background-color: rgb(201, 10, 153);
+    width: 20%;
+    height: 610px;
+    float: left;
+  }
+  aside img {
+    width: 100%;
+    height: 610px;
+  }
+  main {
+    background-color: rgb(6, 209, 67);
+    width: 80%;
+    height: 450px;
+    float: left;
+    overflow: auto;
+  }
+  .container::after {
+    content: "";
+    display: table;
+    clear: both;
+  }
+</style>
+</head>
+<body>
+  <header>
+    <h2>Moje zadania</h2>
+  </header>
+
+  <div class="container">
+    <aside>
+      <img src="obraz.jpg" alt="notatki">
+    </aside>
+
+    <main>
+    </main>
+  </div>
+
+  <nav>
+  </nav>
+
+  <footer>
+    <h3>Notatki: 123456</h3>
+  </footer>
+  <a href="index.html.html"><button>Arkusze</button></a>
+</body>
+</html>

@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="UTF-8" />
+<title>Kolorowany układ</title>
+<style>
+  body {
+    font-family: Arial, sans-serif;
+    width: 320px;
+    margin: 20px auto;
+  }
+  .header, .footer {
+    background-color: rgb(224, 13, 13);
+    text-align: center;
+    font-weight: bold;
+    padding: 10px;
+  }
+  .footer {
+    background-color: rgb(0, 0, 0);
+  }
+  .sections {
+    display: flex;
+  }
+  .section-left, .section-center, .section-right {
+    font-weight: bold;
+    text-align: center;
+    padding: 20px 5px;
+  }
+  .section-left {
+    background-color: rgb(211, 214, 25);
+    width: 80px;
+  }
+  .section-center {
+    background-color: rgb(49, 16, 196);
+    flex-grow: 1;
+  }
+  .section-right {
+    background-color: rgb(92, 10, 10);
+    width: 80px;
+  }
+</style>
+</head>
+<body>
+  <div class="header">header</div>
+  <div class="sections">
+    <div class="section-left">section left</div>
+    <div class="section-center">section center</div>
+    <div class="section-right">section right</div>
+  </div>
+  <div class="footer">footer</div>
+  <a href="index.html.html"><button>Arkusze</button></a>
+</body>
+</html>

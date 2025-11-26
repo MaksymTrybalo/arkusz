@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="UTF-8" />
+<title>Planer zadań</title>
+<style>
+  body {
+    font-family: Verdana, Arial, sans-serif;
+    width: 320px;
+    margin: 20px auto;
+  }
+  header, footer {
+    text-align: center;
+    font-weight: bold;
+    padding: 10px;
+    color: white;
+    text-shadow: 4px 4px DimGray;
+  }
+  header {
+    background-color: MediumPurple;
+  }
+  footer {
+    background-color: MediumPurple;
+  }
+  nav {
+    background-color: MediumPurple;
+    color: white;
+    text-align: center;
+    height: 50px;
+    padding-top: 10px;
+    text-shadow: 4px 4px DimGray;
+  }
+  aside {
+    background-color: lightgreen;
+    width: 20%;
+    height: 610px;
+    float: left;
+  }
+  aside img {
+    width: 100%;
+    height: 610px;
+  }
+  main {
+    background-color: Thistle;
+    width: 80%;
+    height: 450px;
+    float: left;
+    overflow: auto;
+  }
+  .container::after {
+    content: "";
+    display: table;
+    clear: both;
+  }
+</style>
+</head>
+<body>
+  <header>
+    <h2>Moje zadania</h2>
+  </header>
+
+  <div class="container">
+    <aside>
+      <img src="obraz.jpg" alt="notatki">
+    </aside>
+
+    <main>
+    </main>
+  </div>
+
+  <nav>
+  </nav>
+
+  <footer>
+    <h3>Notatki: 123456</h3>
+  </footer>
+  <a href="index.html.html"><button>Arkusze</button></a>
+</body>
+</html>
